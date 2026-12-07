@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: job-feed
+    runtime: python
+    buildCommand: "true"
+    startCommand: python server.py
